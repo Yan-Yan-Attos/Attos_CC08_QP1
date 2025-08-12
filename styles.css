@@ -1,0 +1,132 @@
+
+*{
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+.pagetitle{
+
+    text-align: center;
+    font-size: 3vh;
+
+}
+
+.navigation{
+    
+    display: block;
+    background-color: rgb(221, 125, 0);
+    border: 3px solid #A7754D(236, 134, 0);
+
+}
+
+.main_content{
+
+
+
+}
+
+.aside1{
+
+    display: inline-block;
+    background-color: rgb(241, 188, 123);
+    height: 60vh;
+    width: 60vw;
+    border: 3px solid rgb(199, 150, 87);
+    margin: 1vh
+
+
+}
+
+.aside2{
+
+    display: inline-block;
+    background-color: #f1bc7b;
+    height: 60vh;
+    width: 35vw;
+    border: 3px solid rgb(236, 134, 0);
+    margin: 1vh;
+
+
+}
+
+.section1{
+
+    display: inline-block;
+    background-color: #f1bc7b;
+    height: 15vh;
+    width: 48vw;
+    border: 3px solid rgb(236, 134, 0);
+    margin: 1vh;
+    
+
+}
+
+.section2{
+
+    display: inline-block;
+    background-color: #f1bc7b;
+    height: 15vh;
+    width: 48vw;
+    border: 3px solid #f1bc7b;
+    margin: 1vh;
+    
+    
+}
+
+.footer_page{
+
+    display: block;
+    background-color: #f1bc7b;
+    border: 3px solid rgb(236, 134, 0);
+
+}
+
+
+
+
+
+
+
+@media screen and (max-width: 1000px) {
+
+    .aside1{
+
+    display: block;
+    height: 60vh;
+    width: 90vw;
+    margin: 1vh
+
+    }
+
+    .aside2{
+
+    display: block;
+    height: 60vh;
+    width: 90vw;
+    margin: 1vh
+
+    }
+
+    .section1{
+
+    display: block;
+    height: 15vh;
+    width: 90vw;
+    margin: 1vh
+
+    }
+
+    .section2{
+
+    display: block;
+    
+    height: 15vh;
+    width: 90vw;
+    margin: 1vh
+
+    }
+
+}
